@@ -1,0 +1,17 @@
+name: Keep the engine out
+description: For maintainers. Ask for no pull requests from the engine.
+title: "Keep out: owner/repo"
+labels: ["keep-out"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything you want me to know
+      description: Optional. A link to your contribution rules helps.

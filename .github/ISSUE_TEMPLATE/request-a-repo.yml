@@ -1,0 +1,35 @@
+name: Request a repo
+description: Point the engine at an open-source project that is open to AI help.
+title: "Request: owner/repo"
+labels: ["request"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: The GitHub address of the project.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your link to the project
+      options:
+        - I maintain it
+        - I contribute to it
+        - I use it
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What should the engine look at?
+      description: A known bug, an issue number, or an area that breaks. Optional.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: As far as I know, this project's rules allow AI-assisted contributions.
+          required: true
