@@ -4,10 +4,11 @@ The public list for [LGTM Town](https://lgtmtown.com), a paper hill town where e
 
 The fixes come from an engine I built that hunts for real bugs with AI agents. Every bug fix it files is checked against a test that fails without it. It works under my name, and I answer for every change.
 
-## Two things you can do here
+## Request a repo
 
-- **Request a repo.** Know an open-source project with real bugs that is open to AI help? [Open a request](../../issues/new?template=request-a-repo.yml).
-- **Keep the engine out.** Maintain a project and want no pull requests from the engine? [Say so](../../issues/new?template=keep-the-engine-out.yml). It becomes a garden in the town and I don't name it there.
+Know an open-source project with real bugs that is open to AI help? [Open a request](../../issues/new?template=request-a-repo.yml).
+
+Maintain a project and want no pull requests from the engine? Send me a note with the form on [lgtmtown.com](https://lgtmtown.com/#hello). It becomes a garden in the town, and I don't name it.
 
 ## How requests work
 
